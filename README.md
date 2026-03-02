@@ -377,7 +377,7 @@ This project follows the **ADLC (Agent Development Life Cycle)** methodology:
 
 ## License
 
-MIT
+Copyright 2026 Chandran Sellappan. Licensed under the Apache License, Version 2.0.
 
 ---
 
