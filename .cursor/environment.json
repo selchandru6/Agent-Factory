@@ -1,0 +1,17 @@
+{
+  "name": "Agent Factory",
+  "install": "python3 --version && python3 -m py_compile agent_factory_v2.py run_mcc.py",
+  "terminals": [
+    {
+      "name": "MCC Dashboard",
+      "command": "python3 run_mcc.py --port 8080 --no-open",
+      "description": "Serves the standalone Mission Control Center dashboard (mcc_dashboard.html) at http://localhost:8080. Requires only the Python standard library."
+    }
+  ],
+  "ports": [
+    {
+      "name": "MCC Dashboard",
+      "port": 8080
+    }
+  ]
+}
